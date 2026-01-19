@@ -27,3 +27,9 @@
    detach vdisk
    exit
    ```
+
+## Dọn dẹp npm cache
+1. Xóa npm cache bằng Powershell
+```bash
+npm cache clean --force
+```
